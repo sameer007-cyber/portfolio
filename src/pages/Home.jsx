@@ -7,7 +7,8 @@ import { SkillsSection } from "../components/SkillsSection";
 import { ProjectsSection } from "../components/ProjectsSection";
 import { ContactSection } from "../components/ContactSection";
 import { Footer } from "../components/Footer";
-
+import { ExperienceSection } from "../components/ExperienceSection";
+// place <ExperienceSection /> wherever you want it in the page
 export const Home = () => {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
@@ -22,6 +23,7 @@ export const Home = () => {
       <main>
         <HeroSection />
         <AboutSection />
+        <ExperienceSection/>
         <SkillsSection />
         <ProjectsSection />
         <ContactSection />
